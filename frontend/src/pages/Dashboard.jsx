@@ -2,6 +2,8 @@ import React from 'react';
 import { ArrowRight, Zap, FileText, BarChart3 } from 'lucide-react';
 import { Button, Card } from '../components/common';
 import { useNavigate } from 'react-router-dom';
+import logo from '../assets/logo.svg';
+import heroIllustration from '../assets/hero-illustration.svg';
 
 export const Dashboard = () => {
   const navigate = useNavigate();
@@ -28,9 +30,15 @@ export const Dashboard = () => {
     <div className="space-y-12">
       {/* Hero Section */}
       <div className="text-center py-12">
+        <div className="flex justify-center mb-6">
+          <img src={logo} alt="QC AI Logo" className="w-24 h-24" />
+        </div>
         <h1 className="text-5xl font-bold text-gray-800 mb-4">
           AI Quality Control Procedure Generator
         </h1>
+        <div className="flex justify-center mb-8">
+          <img src={heroIllustration} alt="Hero Illustration" className="w-full max-w-2xl" />
+        </div>
         <p className="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
           Transform your product specifications into comprehensive, industry-standard quality
           control procedures using artificial intelligence.
